@@ -1,0 +1,65 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Slack風の表示イメージ</title><style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; color: #1d1c1d; -webkit-font-smoothing: antialiased; }
+  .label { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; background: #fff3cd; color: #6b4f00; border: 1px solid #f0d78c; }
+  .credit { font-size: 12px; color: #8a8a8a; }
+
+  body { background: #e9e6ee; padding: 28px; width: 1036px; }
+  .frame { background: #fff; border-radius: 10px; box-shadow: 0 4px 18px rgba(0,0,0,.12); overflow: hidden; }
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid #e3e3e3; }
+  .channel { font-weight: 800; font-size: 17px; }
+  .channel small { font-weight: 400; color: #616061; font-size: 13px; margin-left: 10px; }
+  .msgs { padding: 8px 0 18px; }
+  .day { text-align: center; font-size: 12px; font-weight: 700; color: #616061; margin: 10px 0 2px; }
+  .msg { display: flex; gap: 12px; padding: 10px 20px; }
+  .avatar { flex: 0 0 38px; height: 38px; border-radius: 8px; background: #2f6f5e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .body { flex: 1; min-width: 0; }
+  .meta { font-size: 15px; margin-bottom: 4px; }
+  .name { font-weight: 800; }
+  .app { font-size: 10px; background: #e8e8e8; color: #616061; padding: 1px 4px; border-radius: 3px; margin: 0 6px; vertical-align: 2px; }
+  .time { font-size: 12px; color: #616061; }
+  .card { border-left: 4px solid #d6d6d6; padding: 2px 0 2px 14px; font-size: 15px; line-height: 1.55; }
+  .b-header { font-size: 18px; font-weight: 800; margin: 2px 0 8px; }
+  .b-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin-bottom: 10px; }
+  .b-section { margin-bottom: 10px; }
+  .quote { border-left: 4px solid #ddd; padding-left: 10px; color: #333; margin-top: 2px; }
+  .b-context { font-size: 12.5px; color: #616061; margin: 4px 0 8px; }
+  .b-actions { margin: 2px 0 8px; }
+  .btn { display: inline-block; font-size: 14px; font-weight: 700; padding: 6px 14px; border-radius: 6px; border: 1px solid #ccc; }
+  .btn.primary { background: #007a5a; color: #fff; border-color: #007a5a; }
+  .btn.danger { background: #c4314b; color: #fff; border-color: #c4314b; }
+  .mention { background: #e8f5fa; color: #1264a3; border-radius: 3px; padding: 0 3px; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .warn { display: inline-block; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; background: #ecb22e; color: #fff; font-weight: 800; font-size: 11px; margin-right: 4px; }
+  .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+  </style></head><body>
+  <div class="frame">
+    <div class="top"><div class="channel"># お問い合わせ通知<small>フォームの新しい受付が届くチャンネル</small></div><span class="label">Slack風の表示イメージ（実際の画面ではありません）</span></div>
+    <div class="msgs">
+      <div class="day">12月3日（木）</div>
+      <div class="msg">
+      <div class="avatar">受</div>
+      <div class="body">
+        <div class="meta"><span class="name">フォーム振り分け</span><span class="app">アプリ</span><span class="time">08:10</span></div>
+        <div class="card"><div class="b-header">【見積】新しい受付 F-20261203-0001</div>
+<div class="b-fields"><div><b>種別</b><br>見積</div><div><b>優先度</b><br><span class="dot" style="background:#ecb22e"></span> 中</div><div><b>担当</b><br><span class="mention">@佐藤 美咲</span></div><div><b>受付日時</b><br>2026/12/03（木） 08:10</div><div><b>会社名・お名前</b><br>株式会社いわい旅館 岩井 舞 様</div><div><b>連絡先</b><br>iwai@example.com<br>03-0000-0000</div></div>
+<div class="b-section"><b>要約</b><div class="quote">予約台帳と売上の集計をまとめて自動化したいです。お見積りをお願いします。</div></div>
+<div class="b-actions"><span class="btn primary">受付一覧を開く</span></div>
+<div class="b-context">種別の決め方: 選択肢「見積依頼」 ／ 優先度の決め方: 見積依頼</div></div>
+      </div>
+    </div>
+<div class="msg">
+      <div class="avatar">受</div>
+      <div class="body">
+        <div class="meta"><span class="name">フォーム振り分け</span><span class="app">アプリ</span><span class="time">09:02</span></div>
+        <div class="card"><div class="b-header">【その他】新しい受付 F-20261203-0003</div>
+<div class="b-fields"><div><b>種別</b><br>その他</div><div><b>優先度</b><br><span class="dot" style="background:#e01e5a"></span> 高</div><div><b>担当</b><br><span class="mention">@渡辺 誠</span></div><div><b>受付日時</b><br>2026/12/03（木） 09:02</div><div><b>会社名・お名前</b><br>藤田印刷株式会社 藤田 千夏 様</div><div><b>連絡先</b><br>fujita@example.com<br>03-0000-0000</div></div>
+<div class="b-section"><b>要約</b><div class="quote">大至急お願いします。フォームの通知メールが昨日から届いていません。</div></div>
+<div class="b-actions"><span class="btn danger">受付一覧を開く</span></div>
+<div class="b-context">種別の決め方: キーワードなし ／ 優先度の決め方: キーワード「大至急」</div></div>
+      </div>
+    </div>
+    </div>
+  </div>
+  <div class="foot"><span class="credit">送っている JSON は scripts/simulate.js の出力と同じ（Block Kit）。会社名・人名・連絡先はすべて架空です。</span><span class="credit">ひまつくり工房</span></div>
+  </body></html>

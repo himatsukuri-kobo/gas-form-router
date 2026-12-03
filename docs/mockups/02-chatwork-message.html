@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Chatwork風の表示イメージ</title><style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; color: #1d1c1d; -webkit-font-smoothing: antialiased; }
+  .label { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; background: #fff3cd; color: #6b4f00; border: 1px solid #f0d78c; }
+  .credit { font-size: 12px; color: #8a8a8a; }
+
+  body { background: #dfe6ec; padding: 28px; width: 1036px; }
+  .frame { background: #fff; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.12); overflow: hidden; }
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; background: #f3f6f8; border-bottom: 1px solid #dde3e8; }
+  .room { font-weight: 700; font-size: 16px; color: #23313f; }
+  .room small { font-weight: 400; color: #6b7a88; font-size: 12.5px; margin-left: 10px; }
+  .msgs { padding: 6px 0 12px; }
+  .msg { display: flex; gap: 12px; padding: 14px 20px; border-bottom: 1px solid #eef1f4; }
+  .msg:last-child { border-bottom: 0; }
+  .avatar { flex: 0 0 40px; height: 40px; border-radius: 50%; background: #c8522a; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .body { flex: 1; min-width: 0; }
+  .meta { display: flex; justify-content: space-between; font-size: 13px; color: #6b7a88; margin-bottom: 6px; }
+  .name { font-weight: 700; color: #23313f; font-size: 14px; }
+  .text { font-size: 14.5px; line-height: 1.7; color: #23313f; }
+  .to { margin-bottom: 6px; }
+  .to-chip { display: inline-block; font-size: 11px; font-weight: 800; background: #2a9d8f; color: #fff; border-radius: 3px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; }
+  .info { border: 1px solid #c9d6e2; border-radius: 4px; overflow: hidden; }
+  .info-title { background: #eaf1f7; padding: 6px 12px; font-weight: 700; border-bottom: 1px solid #c9d6e2; }
+  .i { display: inline-block; width: 17px; height: 17px; line-height: 17px; text-align: center; border-radius: 50%; background: #4a90c2; color: #fff; font-size: 11px; font-style: italic; font-family: Georgia, serif; margin-right: 8px; vertical-align: 1px; }
+  .info-body { padding: 8px 12px; }
+  .info-body hr { border: 0; border-top: 1px solid #dfe6ec; margin: 8px 0; }
+  .link { color: #2f6fb0; text-decoration: underline; word-break: break-all; }
+  .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+  </style></head><body>
+  <div class="frame">
+    <div class="top"><div class="room">お問い合わせ対応<small>見積・採用の受付が届くグループチャット</small></div><span class="label">Chatwork風の表示イメージ（実際の画面ではありません）</span></div>
+    <div class="msgs"><div class="msg">
+      <div class="avatar">受</div>
+      <div class="body">
+        <div class="meta"><span class="name">フォーム振り分け（ボット）</span><span class="time">2026年12月3日 08:45</span></div>
+        <div class="text"><div class="to"><span class="to-chip">TO</span>渡辺 誠 さん</div><div class="info"><div class="info-title"><span class="i">i</span>【採用】新しい受付 F-20261203-0002</div><div class="info-body">種別: 採用<br>優先度: 低<br>担当: 渡辺 誠<br>受付日時: 2026/12/03（木） 08:45<br>お客さま: 前田 隼 様<br>連絡先: maeda@example.com / 090-0000-0000<hr>要約: 中途採用の面接日程について質問です。<br>受付一覧: <span class="link">https://docs.google.com/spreadsheets/d/EXAMPLE_SHEET_ID/edit#gid=0</span></div></div></div>
+      </div>
+    </div>
+<div class="msg">
+      <div class="avatar">受</div>
+      <div class="body">
+        <div class="meta"><span class="name">フォーム振り分け（ボット）</span><span class="time">2026年12月3日 09:38</span></div>
+        <div class="text"><div class="to"><span class="to-chip">TO</span>佐藤 美咲 さん</div><div class="info"><div class="info-title"><span class="i">i</span>【見積】新しい受付 F-20261203-0006</div><div class="info-body">種別: 見積<br>優先度: 高（キーワード「本日中」）<br>担当: 佐藤 美咲<br>受付日時: 2026/12/03（木） 09:38<br>お客さま: 後藤建設株式会社 後藤 直樹 様<br>連絡先: goto@example.com / 03-0000-0000<hr>要約: 日報の集計を自動化したいです。本日中に概算だけでも知りたいです。<br>受付一覧: <span class="link">https://docs.google.com/spreadsheets/d/EXAMPLE_SHEET_ID/edit#gid=0</span></div></div></div>
+      </div>
+    </div></div>
+  </div>
+  <div class="foot"><span class="credit">送っている本文は scripts/simulate.js の出力と同じ（API の body）。会社名・人名・連絡先はすべて架空です。</span><span class="credit">ひまつくり工房</span></div>
+  </body></html>

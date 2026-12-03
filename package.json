@@ -1,0 +1,17 @@
+{
+  "name": "gas-form-router",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google フォームの回答を整理し、Slack・Chatwork に通知して担当を割り振る Google Apps Script のデモ",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "simulate": "node scripts/simulate.js",
+    "mockups": "node scripts/render-mockups.js",
+    "screenshots": "node scripts/render-mockups.js && sh scripts/screenshots.sh",
+    "push": "npx @google/clasp push"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
